@@ -56,6 +56,7 @@ let ideas = [];
 let activeCard;
 let combination;
 let activeTrial;
+let settings = [];
 
 function saveMemo(category, title, body, button) {
   const feedback = $('feedback');
@@ -89,19 +90,36 @@ function showCard(idea) {
   $('card').hidden = false;
   $('field-name').textContent = idea.field;
   $('title').textContent = idea.title;
+  $('card-choice').value = idea.id;
+  const timeline = Array.isArray(idea.timeline) ? idea.timeline : [];
+  $('history').hidden = !timeline.length;
+  $('timeline').replaceChildren(...timeline.map(step => {
+    const item = document.createElement('li');
+    item.textContent = step;
+    return item;
+  }));
+  $('turning-point').textContent = idea.turningPoint || '';
+  const filtered = visibleIdeas();
+  $('previous').disabled = filtered.indexOf(idea) <= 0;
+  $('next').disabled = filtered.indexOf(idea) >= filtered.length - 1;
   for (const name of Object.keys(cardFields)) $(name).textContent = idea[name];
   const source = $('source');
   source.textContent = '出典　';
-  if (idea.url && /^https:\/\//i.test(idea.url)) {
-    const link = document.createElement('a');
-    link.href = idea.url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.textContent = idea.source;
-    source.append(link);
-  } else {
-    source.append(idea.source);
-  }
+  const sources = Array.isArray(idea.sources) && idea.sources.length
+    ? idea.sources : [{title: idea.source, url: idea.url}];
+  sources.forEach((item, index) => {
+    if (index) source.append(' ／ ');
+    if (typeof item.url === 'string' && /^https:\/\//i.test(item.url)) {
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = item.title;
+      source.append(link);
+    } else {
+      source.append(item.title || idea.source);
+    }
+  });
   $('shuffle').disabled = visibleIdeas().length < 2;
   $('updated').textContent = $('updated').dataset.loaded;
 }
@@ -115,12 +133,19 @@ async function loadFeed() {
     ideas = feed.ideas.filter(idea => idea && fields.every(name => typeof idea[name] === 'string'));
     if (!ideas.length) throw new Error('Empty feed');
     $('updated').dataset.loaded = `${feed.updated} 更新 · ${ideas.length}枚`;
+    $('field').replaceChildren(new Option('すべて', ''));
     for (const field of [...new Set(ideas.map(idea => idea.field))]) {
       $('field').add(new Option(field, field));
     }
     $('latest').disabled = false;
     $('latest').textContent = '最新に戻る';
-    $('combine').disabled = $('field').options.length < 3;
+    $('combine').disabled = ideas.length < 2;
+    $('random-combine').disabled = ideas.length < 2;
+    updateCardChoices();
+    $('partner').replaceChildren(new Option('異分野からランダム', ''),
+      ...ideas.map(idea => new Option(idea.field + ' ／ ' + idea.title, idea.id)));
+    $('partner').disabled = false;
+    $('random-partner').disabled = ideas.length < 2;
     showCard(ideas[0]);
   } catch {
     $('updated').textContent = 'カードを読み込めませんでした。';
@@ -129,40 +154,155 @@ async function loadFeed() {
   }
 }
 
-$('field').onchange = () => showCard(visibleIdeas()[0]);
+function updateCardChoices() {
+  $('card-choice').replaceChildren(...visibleIdeas().map(idea => new Option(idea.title, idea.id)));
+  $('card-choice').disabled = false;
+}
+
+$('field').onchange = () => {
+  updateCardChoices();
+  showCard(visibleIdeas()[0]);
+};
+$('card-choice').onchange = () => showCard(ideas.find(idea => idea.id === $('card-choice').value));
+$('previous').onclick = () => {
+  const filtered = visibleIdeas();
+  showCard(filtered[filtered.indexOf(activeCard) - 1]);
+};
+$('next').onclick = () => {
+  const filtered = visibleIdeas();
+  showCard(filtered[filtered.indexOf(activeCard) + 1]);
+};
 $('shuffle').onclick = () => showCard(pick(visibleIdeas().filter(idea => idea !== activeCard)));
 $('latest').onclick = () => {
   if (!ideas.length) return loadFeed();
   $('field').value = '';
+  updateCardChoices();
   showCard(ideas[0]);
 };
 $('save-card').onclick = event => {
   const body = Object.entries(cardFields).map(([key, label]) => `${label}　${activeCard[key]}`);
-  body.push(`出典　${activeCard.source} ${activeCard.url}`.trim());
+  if (activeCard.timeline?.length) body.push('実例の歩み\n' + activeCard.timeline.join('\n'), activeCard.turningPoint || '');
+  const sources = activeCard.sources || [{title: activeCard.source, url: activeCard.url}];
+  body.push(...sources.map(source => `出典　${source.title} ${source.url}`.trim()));
   saveMemo('作品課題', activeCard.title, body.join('\n\n'), event.currentTarget);
+};
+
+
+function readStored(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) || fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function refreshSettings() {
+  const selected = $('setting').value;
+  const notes = readStored(KEY, []);
+  const studio = readStored('creative-idea-studio-v1', {});
+  settings = [];
+  if (Array.isArray(notes)) {
+    notes.forEach((note, index) => {
+      if (!note || typeof note.title !== 'string' || typeof note.body !== 'string') return;
+      if (!['世界観', 'キャラクター', 'プロット'].includes(note.category)) return;
+      settings.push({id: 'memo-' + index, title: note.title, body: note.body,
+        label: 'メモ ／ ' + note.category + ' ／ ' + note.title + '（' + (note.status || '未分類') + '）'});
+    });
+  }
+  if (Array.isArray(studio.nodes)) {
+    studio.nodes.forEach((node, index) => {
+      if (!node || typeof node.title !== 'string' || (node.id === 'root' && !node.detail)) return;
+      settings.push({id: 'node-' + index, title: node.title,
+        body: typeof node.detail === 'string' ? node.detail : '',
+        label: '世界観ツリー ／ ' + (node.type || '設定') + ' ／ ' + node.title});
+    });
+  }
+  $('setting').replaceChildren(new Option('設定を使わずに試す', ''),
+    ...settings.map(setting => new Option(setting.label, setting.id)));
+  if (settings.some(setting => setting.id === selected)) $('setting').value = selected;
+  $('random-setting').disabled = settings.length === 0;
+  $('settings-status').textContent = settings.length
+    ? 'この端末から ' + settings.length + ' 件の設定を読み込みました。'
+    : 'この端末に設定が見つかりません。Creative Toolsで世界観・キャラクター・プロットを保存するか、設定のバックアップを取り込むと選べます。';
+  showSetting();
+}
+
+function showSetting() {
+  const setting = settings.find(item => item.id === $('setting').value);
+  $('setting-preview').hidden = !setting;
+  $('setting-body').textContent = setting?.body || '名称のみの設定です。';
+}
+
+$('refresh-settings').onclick = refreshSettings;
+$('setting').onchange = showSetting;
+$('random-setting').onclick = () => {
+  const different = settings.filter(setting => setting.id !== $('setting').value);
+  const setting = pick(different.length ? different : settings);
+  if (!setting) return;
+  $('setting').value = setting.id;
+  showSetting();
+};
+window.addEventListener('storage', event => {
+  if (event.key === KEY || event.key === 'creative-idea-studio-v1' || event.key === null) refreshSettings();
+});
+window.addEventListener('pageshow', refreshSettings);
+
+$('random-partner').onclick = () => {
+  const different = ideas.filter(idea => idea.id !== activeCard.id && idea.id !== $('partner').value);
+  const candidates = different.length ? different : ideas.filter(idea => idea.id !== activeCard.id);
+  $('partner').value = pick(candidates).id;
 };
 
 $('combine').onclick = () => {
   const first = activeCard;
-  const different = ideas.filter(idea => idea.field !== first.field);
+  const otherCards = ideas.filter(idea => idea.id !== first.id);
+  const otherFields = otherCards.filter(idea => idea.field !== first.field);
+  const different = otherFields.length ? otherFields : otherCards;
   const otherChoices = different.filter(idea => idea.id !== combination?.secondId);
-  const second = pick(otherChoices.length ? otherChoices : different);
-  const focus = $('focus').value.trim();
+  const second = ideas.find(idea => idea.id === $('partner').value)
+    || pick(otherChoices.length ? otherChoices : different);
+  if (first.id === second.id) {
+    $('settings-status').textContent = '別の題材を選んでください。同じカードが選ばれています。';
+    return;
+  }
+  const setting = settings.find(item => item.id === $('setting').value);
+  const focus = $('focus').value.trim() || setting?.title || '';
+  const parts = [
+    `試す場面　${focus || '登場人物が公の場で決断を迫られる場面'}`
+  ];
+  if (setting) {
+    parts.push(`選んだ既存設定　${setting.title}\n${setting.body || '名称のみ。詳細は相談時に補う。'}`);
+  }
+  parts.push(
+    `借りる仕組み（${first.field}）\n${first.principle}\n舞台案　${first.world}`,
+    `圧力をかける出来事（${second.field}）\n${second.plot}`,
+    setting
+      ? `当てはめて試す\n「${setting.title}」の人物・組織・場所のうち、誰が上の仕組みを必要としている？ もう一方の出来事で、その仕組みを守ると失うものを一つ決める。既存設定の本文と衝突する条件は、変更案として書き出す。`
+      : '試し書き\n二つが同じ日に起こるとしたら、誰が舞台のルールを守り、誰が例外を求める？ 両者の最初の一言を一行ずつ書く。',
+    `掘り下げる問い\n${first.question}\n${second.question}`,
+    `題材　${first.source} ${first.url}\n${second.source} ${second.url}`
+  );
   combination = {
     secondId: second.id,
     title: focus ? `${focus}の掛け合わせ` : `${first.field} × ${second.field}`,
-    body: [
-      `試す場面　${focus || '登場人物が公の場で決断を迫られる場面'}`,
-      `舞台の条件（${first.field}）\n${first.world}`,
-      `圧力をかける出来事（${second.field}）\n${second.plot}`,
-      `試し書き\n二つが同じ日に起こるとしたら、誰が舞台のルールを守り、誰が例外を求める？ 両者の最初の一言を一行ずつ書く。`,
-      `題材　${first.source} ${first.url}\n${second.source} ${second.url}`
-    ].join('\n\n')
+    body: parts.join('\n\n')
   };
   $('combination').textContent = combination.body;
   $('save-cross').hidden = false;
   $('copy-scene').hidden = false;
 };
+$('random-combine').onclick = () => {
+  const candidates = visibleIdeas().filter(idea => idea.id !== activeCard.id);
+  showCard(pick(candidates.length ? candidates : visibleIdeas()));
+  $('partner').value = '';
+  if (settings.length) {
+    const different = settings.filter(setting => setting.id !== $('setting').value);
+    $('setting').value = pick(different.length ? different : settings).id;
+    showSetting();
+  }
+  $('combine').onclick();
+};
+
 $('save-cross').onclick = event => saveMemo('作品課題', combination.title, combination.body, event.currentTarget);
 
 $('copy-scene').onclick = async event => {
@@ -218,4 +358,5 @@ $('pin').onclick = () => {
 };
 $('save-trial').onclick = event => saveMemo('プロット', activeTrial.title, activeTrial.body, event.currentTarget);
 showExperiment();
+refreshSettings();
 loadFeed();

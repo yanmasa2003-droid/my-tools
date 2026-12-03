@@ -55,3 +55,12 @@ button:disabled { opacity: .5; cursor: default; }
   overflow-wrap: anywhere;
 }
 #feedback:empty { display: none; }
+select { max-width: 100%; }
+.controls > label { min-width: 0; max-width: 100%; }
+.card-picker { flex: 1 1 280px; }
+.card-picker select, #setting { width: 100%; }
+#history { border-left: 2px solid #9f85b3; padding-left: 14px; }
+#history h4 { margin: 12px 0 6px; }
+#timeline { padding-left: 22px; }
+#timeline li { margin-bottom: 8px; }
+#setting-body { white-space: pre-wrap; overflow-wrap: anywhere; }

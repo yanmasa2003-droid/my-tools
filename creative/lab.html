@@ -23,7 +23,10 @@
     <div class="heading"><h2 id="ideas-heading">発想カード</h2><small id="updated" role="status"></small></div>
     <div class="controls">
       <label>分野<select id="field"><option value="">すべて</option></select></label>
+      <label class="card-picker">カードを選ぶ<select id="card-choice" disabled></select></label>
       <button id="shuffle" type="button" disabled>別のお題</button>
+      <button id="previous" type="button" disabled>前へ</button>
+      <button id="next" type="button" disabled>次へ</button>
       <button id="latest" type="button" disabled>最新に戻る</button>
     </div>
     <article id="card" hidden>
@@ -31,11 +34,15 @@
       <h3 id="title"></h3>
       <p id="observation"></p>
       <p id="source"></p>
+      <div id="history" hidden>
+        <h4>実例の歩み</h4><ol id="timeline"></ol>
+        <p id="turning-point"></p>
+      </div>
       <dl>
         <dt>借りる仕組み</dt><dd id="principle"></dd>
-        <dt>キャラ</dt><dd id="character"></dd>
-        <dt>ストーリー</dt><dd id="plot"></dd>
-        <dt>世界観</dt><dd id="world"></dd>
+        <dt>キャラ案</dt><dd id="character"></dd>
+        <dt>ストーリー案</dt><dd id="plot"></dd>
+        <dt>世界観案</dt><dd id="world"></dd>
         <dt>掘り下げる問い</dt><dd id="question"></dd>
       </dl>
       <button id="save-card" type="button">検討メモに保存</button>
@@ -43,11 +50,26 @@
   </section>
   <section id="cross" aria-labelledby="cross-heading">
     <h2 id="cross-heading">掛け合わせ</h2>
-    <p>分野の異なる二枚から、場面の条件と登場人物の選択を組み立てます。</p>
+    <p>題材を選び、保存済みの設定と組み合わせて場面を考えます。ランダム選択も試せます。</p>
     <label>作品内で試したい要素 <small>任意・端末内入力</small>
       <input id="focus" maxlength="100" placeholder="例　主人公の初登場、巡回講義">
     </label>
-    <button id="combine" type="button" disabled>二枚を組み合わせる</button>
+    <div class="controls">
+      <label class="card-picker">掛け合わせる題材<select id="partner" disabled></select></label>
+      <button id="random-partner" type="button" disabled>題材をランダム選択</button>
+    </div>
+    <label>既存設定を選ぶ <small>任意</small><select id="setting">
+      <option value="">設定を使わずに試す</option>
+    </select></label>
+    <div class="controls">
+      <button id="random-setting" type="button" disabled>既存設定をランダム選択</button>
+      <button id="refresh-settings" type="button">保存済み設定を読み直す</button>
+    </div>
+    <p id="settings-status" role="status"></p>
+    <p><a href="./import-tree.html">既存メモを世界観ツリーに取り込む</a></p>
+    <details id="setting-preview" hidden><summary>選んだ設定を確認</summary><p id="setting-body"></p></details>
+    <button id="combine" type="button" disabled>選んだ内容を掛け合わせる</button>
+    <button id="random-combine" type="button" disabled>全てランダムで掛け合わせる</button>
     <div id="combination" aria-live="polite"></div>
     <button id="save-cross" type="button" hidden>掛け合わせを保存</button>
     <button id="copy-scene" type="button" hidden>カイ用の相談文をコピー</button>
