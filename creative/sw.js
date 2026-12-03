@@ -1,7 +1,8 @@
-const CACHE = 'creative-tools-v4';
+const CACHE = 'creative-tools-v5';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './icon.svg',
-  './lab.html', './lab.css', './lab.js', './lab-feed.json'
+  './lab.html', './lab.css', './lab.js', './lab-feed.json',
+  './study.html', './study.css', './study.js', './study-data.json'
 ];
 
 self.addEventListener('install', event => {
@@ -26,7 +27,7 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     try {
       const response = await fetch(request, {cache: 'no-store'});
-      if (response.ok && url.pathname.endsWith('/lab-feed.json')) {
+      if (response.ok && (url.pathname.endsWith('/lab-feed.json') || url.pathname.endsWith('/study-data.json'))) {
         const copy = response.clone();
         try {
           const cache = await caches.open(CACHE);

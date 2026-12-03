@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1eadf">
+  <title>創作の勉強部屋 | Creative Tools</title>
+  <link rel="stylesheet" href="./study.css">
+  <script src="./study.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="./index.html">← Creative Tools</a>
+    <h1>創作の勉強部屋</h1>
+    <p>読んで、比べて、一場面を書く。</p>
+    <nav aria-label="教材の目次">
+      <a href="#lesson-room">脚本術・キャラ作り</a>
+      <a href="#works-room">作品比較</a>
+      <a href="#criticism-room">批評から学ぶ</a>
+      <a href="#world-room">生活から世界を作る</a>
+    </nav>
+    <p id="load-status" role="status">教材を読み込んでいます。</p>
+    <button id="reload" type="button" hidden>読み込み直す</button>
+  </header>
+  <section id="lesson-room">
+    <h2>脚本術・キャラ作り</h2>
+    <p class="muted">要点と練習はこの部屋の編集教材です。関連資料から、元の解説も読めます。</p>
+    <div class="controls">
+      <label>分野<select id="category"><option value="">すべて</option></select></label>
+      <label class="wide">教材<select id="lesson" disabled></select></label>
+      <button id="random-lesson" type="button" disabled>今日の一題</button>
+    </div>
+    <article id="lesson-detail" hidden></article>
+    <div id="practice" hidden>
+      <label for="draft">自分の作品で試す</label>
+      <textarea id="draft" rows="7" placeholder="人物や場面を一つ選んで、短く書いてみる"></textarea>
+      <p id="draft-status" role="status"></p>
+      <div class="controls">
+        <button id="save-practice" type="button">創作メモに保存</button>
+        <button id="copy-practice" type="button">GPTへの相談文をコピー</button>
+        <label class="check"><input id="completed" type="checkbox">この教材に取り組んだ</label>
+      </div>
+      <p id="progress" class="muted"></p>
+      <p id="practice-status" role="status"></p>
+    </div>
+  </section>
+  <section id="works-room">
+    <h2>作品の仕組みを比べる</h2>
+    <p>ジャンプ漫画6作品の1000万部超を資料で確認し、Fate/stay nightも比較参考に加えました。部数は資料公表時点の発行部数です。</p>
+    <label>作品<select id="work" disabled></select></label>
+    <article id="work-detail"></article>
+    <h3>共通点を試す</h3>
+    <p class="muted">6作品を比較した、この部屋の分析です。描き方の共通点を取り出して、自分の場面で確かめます。</p>
+    <div id="patterns"></div>
+  </section>
+  <section id="criticism-room">
+    <h2>批評から学ぶ</h2>
+    <p>執筆者・対象の媒体・評価の論点を添えています。各項目を開くと、終盤や結末に触れる教材が読めます。</p>
+    <div id="criticism"></div>
+    <label>批評を自作で検証する<textarea id="critique-draft" rows="4" placeholder="読みにくくなる条件は何か。自分の原稿でどこを直すか。"></textarea></label>
+    <button id="save-critique" type="button">検証メモを保存</button>
+    <p id="critique-status" role="status"></p>
+  </section>
+  <section id="world-room">
+    <h2>生活から世界を組み立てる</h2>
+    <p>台所、道場、仕事、国家の暮らしを足場に、架空の技術や制度の違いを考えます。大きな例外は、普段の法則を描いてから置きます。</p>
+    <label>作品の方針<textarea id="direction" rows="4"></textarea></label>
+    <p class="muted">この端末に保存し、発想実験室の掛け合わせ・相談文にも使います。</p>
+    <button id="save-direction" type="button">方針を保存</button>
+    <p id="direction-status" role="status"></p>
+    <div class="controls">
+      <label class="wide">試す題材<select id="world-preset">
+        <option value="kitchen">台所と熱源</option>
+        <option value="dojo">道場と戦闘技術</option>
+        <option value="country">国と産業</option>
+        <option value="exception">普段の法則から外れる場所</option>
+      </select></label>
+      <button id="load-preset" type="button">例を見る</button>
+    </div>
+    <p id="preset-example" class="example"></p>
+    <label>元になる暮らし・役割<input id="ordinary" maxlength="500" placeholder="例　毎朝、店で湯を沸かす"></label>
+    <label>架空の仕組み・現実から変わる部分<textarea id="difference" rows="3" placeholder="例　熱源の仕組み。操作や支払いはどうなるか。"></textarea></label>
+    <label>利用者、修理する人、制度への影響<textarea id="consequence" rows="3" placeholder="例　専門家の点検と月々の利用料金がある"></textarea></label>
+    <label>一場面にするなら<textarea id="world-scene" rows="4" placeholder="人物は、その道具や制度を使って何をしたいか。"></textarea></label>
+    <button id="save-world" type="button">世界観の検討メモに保存</button>
+    <p id="world-status" role="status"></p>
+  </section>
+  <footer><a href="./lab.html">発想実験室へ</a>　<a href="./index.html">創作メモへ</a></footer>
+</main>
+</body>
+</html>

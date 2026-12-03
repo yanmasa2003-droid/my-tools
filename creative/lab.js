@@ -196,6 +196,17 @@ function readStored(key, fallback) {
   }
 }
 
+function worldDirection() {
+  const saved = readStored('creative-world-direction-v1', {});
+  return typeof saved.text === 'string' && saved.text.trim()
+    ? saved.text
+    : '現実に近い暮らし、道具、武術、仕事、国家を土台にした異能バトル。架空の技術は日常の用途や制度と結びつける。大きな例外は物語の要所に絞り、普段の法則との違いを描く。';
+}
+
+function showDirection() {
+  $('world-direction').textContent = '作品方針　' + worldDirection();
+}
+
 function refreshSettings() {
   const selected = $('setting').value;
   const notes = readStored(KEY, []);
@@ -244,8 +255,12 @@ $('random-setting').onclick = () => {
 };
 window.addEventListener('storage', event => {
   if (event.key === KEY || event.key === 'creative-idea-studio-v1' || event.key === null) refreshSettings();
+  if (event.key === 'creative-world-direction-v1' || event.key === null) showDirection();
 });
-window.addEventListener('pageshow', refreshSettings);
+window.addEventListener('pageshow', () => {
+  refreshSettings();
+  showDirection();
+});
 
 $('random-partner').onclick = () => {
   const different = ideas.filter(idea => idea.id !== activeCard.id && idea.id !== $('partner').value);
@@ -268,12 +283,14 @@ $('combine').onclick = () => {
   const setting = settings.find(item => item.id === $('setting').value);
   const focus = $('focus').value.trim() || setting?.title || '';
   const parts = [
+    `作品方針\n${worldDirection()}`,
     `試す場面　${focus || '登場人物が公の場で決断を迫られる場面'}`
   ];
   if (setting) {
     parts.push(`選んだ既存設定　${setting.title}\n${setting.body || '名称のみ。詳細は相談時に補う。'}`);
   }
   parts.push(
+    '当てはめ方\n題材の因果関係を、身近な暮らし・道具・武術・仕事・制度に置き換えて試す。大きな異常を使う場合は、普段の法則との境界を一つ描く。',
     `借りる仕組み（${first.field}）\n${first.principle}\n舞台案　${first.world}`,
     `圧力をかける出来事（${second.field}）\n${second.plot}`,
     setting
@@ -359,4 +376,5 @@ $('pin').onclick = () => {
 $('save-trial').onclick = event => saveMemo('プロット', activeTrial.title, activeTrial.body, event.currentTarget);
 showExperiment();
 refreshSettings();
+showDirection();
 loadFeed();
