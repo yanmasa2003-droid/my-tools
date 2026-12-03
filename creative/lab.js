@@ -161,8 +161,28 @@ $('combine').onclick = () => {
   };
   $('combination').textContent = combination.body;
   $('save-cross').hidden = false;
+  $('copy-scene').hidden = false;
 };
 $('save-cross').onclick = event => saveMemo('作品課題', combination.title, combination.body, event.currentTarget);
+
+$('copy-scene').onclick = async event => {
+  const button = event.currentTarget;
+  const feedback = $('feedback');
+  const prompt = [
+    '『カイの彷徨（カイの咆哮）』に取り入れる仮案を、以下の二つの題材から作ってください。',
+    '今ある設定を前提に、誰の視点で始まり、どんな二択を迫られ、選択の代償がその街の暮らしや制度にどう残るかを、一場面にしてください。',
+    '設定とぶつかる点があれば明記し、不明点は仮定としてください。',
+    combination.body
+  ].join('\n\n');
+  try {
+    await navigator.clipboard.writeText(prompt);
+    feedback.textContent = '相談文をコピーしました。';
+  } catch {
+    feedback.textContent = 'コピーできませんでした。掛け合わせの本文を選択してコピーできます。';
+  }
+  button.after(feedback);
+};
+
 
 function updateTrial() {
   const experiment = experiments[Number($('experiment').value)];
