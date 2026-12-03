@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171126">
+  <meta name="color-scheme" content="dark">
+  <title>発想実験室 | Creative Tools</title>
+  <link rel="stylesheet" href="./lab.css">
+  <script src="./lab.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="./index.html">← Creative Tools</a>
+    <h1>発想実験室</h1>
+    <p>現実の仕組みを借りて、物語の一場面を変えてみる。</p>
+  </header>
+  <nav aria-label="実験室のページ">
+    <a href="#ideas">発想カード</a><a href="#cross">掛け合わせ</a><a href="#trial">条件実験</a>
+  </nav>
+  <section id="ideas" aria-labelledby="ideas-heading">
+    <div class="heading"><h2 id="ideas-heading">発想カード</h2><small id="updated" role="status"></small></div>
+    <div class="controls">
+      <label>分野<select id="field"><option value="">すべて</option></select></label>
+      <button id="shuffle" type="button" disabled>別のお題</button>
+      <button id="latest" type="button" disabled>最新に戻る</button>
+    </div>
+    <article id="card" hidden>
+      <p id="field-name" class="tag"></p>
+      <h3 id="title"></h3>
+      <p id="observation"></p>
+      <p id="source"></p>
+      <dl>
+        <dt>借りる仕組み</dt><dd id="principle"></dd>
+        <dt>キャラ</dt><dd id="character"></dd>
+        <dt>ストーリー</dt><dd id="plot"></dd>
+        <dt>世界観</dt><dd id="world"></dd>
+        <dt>掘り下げる問い</dt><dd id="question"></dd>
+      </dl>
+      <button id="save-card" type="button">検討メモに保存</button>
+    </article>
+  </section>
+  <section id="cross" aria-labelledby="cross-heading">
+    <h2 id="cross-heading">掛け合わせ</h2>
+    <p>分野の異なる二枚から、場面の条件と登場人物の選択を組み立てます。</p>
+    <label>作品内で試したい要素 <small>任意・端末内入力</small>
+      <input id="focus" maxlength="100" placeholder="例　主人公の初登場、巡回講義">
+    </label>
+    <button id="combine" type="button" disabled>二枚を組み合わせる</button>
+    <div id="combination" aria-live="polite"></div>
+    <button id="save-cross" type="button" hidden>掛け合わせを保存</button>
+  </section>
+  <section id="trial" aria-labelledby="trial-heading">
+    <h2 id="trial-heading">条件を変えて、展開を比べる</h2>
+    <p>条件を選ぶと、同じ事件で誰が動けるか、何を失うかが変わります。</p>
+    <label>実験<select id="experiment"></select></label>
+    <p id="setup"></p>
+    <div class="controls" id="parameters"></div>
+    <div id="outcome" class="outcome" aria-live="polite"></div>
+    <button id="pin" type="button">この展開を比較に固定</button>
+    <button id="save-trial" type="button">展開を保存</button>
+    <div id="comparison" class="comparison" hidden>
+      <h3>固定した展開</h3><p id="pinned"></p>
+    </div>
+  </section>
+  <p id="feedback" role="status"></p>
+  <a href="./index.html">創作メモに戻る</a>
+</main>
+</body>
+</html>

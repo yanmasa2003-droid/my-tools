@@ -1,0 +1,57 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #f7efff;
+  background: #171126;
+  line-height: 1.65;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: max(24px, env(safe-area-inset-top)) 18px max(40px, env(safe-area-inset-bottom));
+}
+header {
+  padding: 26px 22px 23px;
+  background: radial-gradient(ellipse at 90% 15%, #58385f, transparent 62%), #242039;
+  border: 1px solid #6b517d;
+  border-radius: 23px;
+}
+h1 { font-size: clamp(32px, 8vw, 52px); line-height: 1.2; margin: 14px 0 4px; }
+h2 { font-size: 23px; margin: 0; }
+h3 { font-size: 22px; margin: 4px 0; }
+p { margin: 8px 0 14px; }
+a { color: #dfc4ff; }
+nav, .controls, .heading { display: flex; align-items: end; flex-wrap: wrap; gap: 10px; }
+nav { margin: 16px 0; }
+nav a { padding: 6px 10px; }
+section {
+  background: #211a31;
+  border: 1px solid #514064;
+  padding: clamp(14px, 4vw, 24px);
+  border-radius: 18px;
+  margin: 16px 0;
+}
+.heading { justify-content: space-between; align-items: baseline; }
+article { margin-top: 16px; padding-top: 15px; border-top: 1px solid #655174; }
+dt { color: #f1c293; font-weight: 650; }
+dd { margin: 0 0 12px; }
+small, .tag { color: #e0cce9; }
+.tag { font-size: 14px; letter-spacing: .05em; }
+label { display: block; margin-top: 10px; }
+input, select, button { font: inherit; font-size: 16px; min-height: 44px; border-radius: 10px; padding: 8px 12px; }
+input, select { display: block; color: inherit; background: #171126; border: 1px solid #806797; }
+input { width: 100%; margin-bottom: 12px; }
+button { background: #dcc0ff; color: #261636; border: 0; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid #ffc197; outline-offset: 3px; }
+.outcome, .comparison, #combination:not(:empty) {
+  padding: 12px 14px;
+  margin: 14px 0;
+  background: #2d2440;
+  border-left: 3px solid #efbc91;
+  border-radius: 0 10px 10px 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#feedback:empty { display: none; }
