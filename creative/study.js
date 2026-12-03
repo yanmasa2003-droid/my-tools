@@ -117,15 +117,31 @@ function showProgress() {
 
 function showWork() {
   const work = data.works.find(work => work.id === $('work').value);
+  if (!work) {
+    $('work-detail').replaceChildren(paragraph('条件に合う作品がありません。ジャンルや検索語を変えてください。'));
+    return;
+  }
   const definition = element('dl');
   for (const [heading, text] of [
-    ['比較対象', work.scope], ['発行部数の確認', work.circulation],
+    ['ジャンル', work.genre], ['比較対象', work.scope], ['発行部数の確認', work.circulation],
     ['暮らしと世界', work.world], ['物語への入口', work.entry],
     ['描き方の分析', work.engine], ['自作で試す', work.borrow], ['問い', work.question]
   ]) {
     definition.append(element('dt', heading), element('dd', text));
   }
   $('work-detail').replaceChildren(element('h3', work.title), definition, links(work.sources));
+}
+
+function filterWorks() {
+  const previous = $('work').value;
+  const query = $('work-search').value.trim().toLocaleLowerCase();
+  const works = data.works.filter(work => (!$('work-genre').value || work.genre === $('work-genre').value)
+    && work.title.toLocaleLowerCase().includes(query));
+  $('work').replaceChildren(...works.map(work => new Option(work.title, work.id)));
+  if (works.some(work => work.id === previous)) $('work').value = previous;
+  $('work').disabled = !works.length;
+  $('work-count').textContent = works.length + ' / ' + data.works.length + '作品';
+  showWork();
 }
 
 function renderPatterns() {
@@ -141,14 +157,18 @@ function renderPatterns() {
 }
 
 function renderCriticism() {
-  $('criticism').replaceChildren(...data.criticism.map(item => {
+  const cases = data.criticism.filter(item => !$('criticism-work').value || item.workId === $('criticism-work').value);
+  $('criticism-count').textContent = cases.length + ' / ' + data.criticism.length + '件（対象は原作の発行部数1000万部超を確認した作品）';
+  $('criticism').replaceChildren(...cases.map(item => {
+    const work = data.works.find(work => work.id === item.workId);
     const details = element('details');
     details.append(element('summary', item.work + ' ／ ' + item.title),
       paragraph(item.scope + ' ・ ' + item.level),
+      paragraph('原作の発行部数確認：' + work.circulation),
       paragraph(item.voice), element('h4', '資料で論じられたこと'), paragraph(item.claim),
       element('h4', 'この部屋の検討'), paragraph(item.other),
       element('h4', '自作への応用'), paragraph(item.application),
-      element('h4', '短い練習'), paragraph(item.exercise), links(item.sources));
+      element('h4', '短い練習'), paragraph(item.exercise), links([...new Set([...item.sources, ...work.sources])]));
     return details;
   }));
 }
@@ -163,12 +183,16 @@ async function loadData() {
     data = next;
     $('category').replaceChildren(new Option('すべて', ''),
       ...[...new Set(data.lessons.map(lesson => lesson.category))].map(category => new Option(category, category)));
-    $('work').replaceChildren(...data.works.map(work => new Option(work.title, work.id)));
+    $('work-genre').replaceChildren(new Option('すべて', ''),
+      ...[...new Set(data.works.map(work => work.genre))].map(genre => new Option(genre, genre)));
+    $('criticism-work').replaceChildren(new Option('すべて', ''),
+      ...data.works.filter(work => data.criticism.some(item => item.workId === work.id)).map(work => new Option(work.title, work.id)));
+    $('work-coverage').textContent = data.works.filter(work => work.eligible).length + '作品の1000万部超を確認 ＋ 他媒体の参考作品 ' + data.works.filter(work => !work.eligible).length + '作品';
     $('lesson').disabled = false;
     $('work').disabled = false;
     $('random-lesson').disabled = false;
     filterLessons();
-    showWork();
+    filterWorks();
     renderPatterns();
     renderCriticism();
     $('load-status').textContent = data.updated + ' 更新 ／ ' + data.lessons.length
@@ -183,6 +207,9 @@ $('reload').onclick = loadData;
 $('category').onchange = filterLessons;
 $('lesson').onchange = showLesson;
 $('work').onchange = showWork;
+$('work-genre').onchange = filterWorks;
+$('work-search').oninput = filterWorks;
+$('criticism-work').onchange = renderCriticism;
 $('random-lesson').onclick = () => {
   const candidates = [...$('lesson').options].filter(option => option.value !== currentLesson.id);
   if (!candidates.length) return;

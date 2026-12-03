@@ -1,4 +1,4 @@
-const CACHE = 'creative-tools-v5';
+const CACHE = 'creative-tools-v6';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './icon.svg',
   './lab.html', './lab.css', './lab.js', './lab-feed.json',

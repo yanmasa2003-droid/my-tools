@@ -88,6 +88,138 @@
     "adaptation": {
       "title": "小野寺系「デスノートLNW」評・Real Sound 2016年11月4日",
       "url": "https://realsound.jp/movie/2016/11/post-3134.html"
+    },
+    "hagaren-overview": {
+      "title": "鋼の錬金術師 作品紹介・部数確認資料",
+      "url": "https://www.jp.square-enix.com/company/ja/news/2021/html/275b27e710d3e2bd5b1c4bf86ac2303df3c14762.html"
+    },
+    "nodame-overview": {
+      "title": "のだめカンタービレ 作品紹介・部数確認資料",
+      "url": "https://www.tohostage.com/nodame/intro.html"
+    },
+    "nodame-story": {
+      "title": "フジテレビ「のだめカンタービレ」作品紹介",
+      "url": "https://www.fujitv.co.jp/b_hp/nodame/"
+    },
+    "chihaya-overview": {
+      "title": "ちはやふる 作品紹介・部数確認資料",
+      "url": "https://www.ntv.co.jp/chihayafuru-meguri/original/"
+    },
+    "fruits-overview": {
+      "title": "フルーツバスケット 作品紹介・部数確認資料",
+      "url": "https://fruba.jp/introduction/"
+    },
+    "spacebrothers-overview": {
+      "title": "宇宙兄弟 作品紹介・部数確認資料",
+      "url": "https://koyamachuya.com/about/"
+    },
+    "yotsuba-overview": {
+      "title": "よつばと！ 作品紹介・部数確認資料",
+      "url": "https://www.kadokawa.co.jp/topics/12944/"
+    },
+    "kimitodo-overview": {
+      "title": "君に届け 作品紹介・部数確認資料",
+      "url": "https://www.production-ig.co.jp/hotnews/2023/090401.html"
+    },
+    "kimitodo-story": {
+      "title": "アニメ「君に届け」作品紹介",
+      "url": "https://kimitodo.com/"
+    },
+    "frieren-overview": {
+      "title": "葬送のフリーレン 作品紹介・部数確認資料",
+      "url": "https://frieren-anime.jp/intro/"
+    },
+    "kusuri-overview": {
+      "title": "薬屋のひとりごと 作品紹介・部数確認資料",
+      "url": "https://www.infos.inc/news/46338/"
+    },
+    "kusuri-story": {
+      "title": "アニメ「薬屋のひとりごと」第1期紹介",
+      "url": "https://kusuriyanohitorigoto.jp/season1/index.html"
+    },
+    "goldenkamuy-overview": {
+      "title": "ゴールデンカムイ 作品紹介・部数確認資料",
+      "url": "https://www.kamuy-anime.com/introduction/index.html"
+    },
+    "dungeonmeshi-overview": {
+      "title": "ダンジョン飯 作品紹介・部数確認資料",
+      "url": "https://corporate.goodsmile.com/ja/news/2178/"
+    },
+    "dungeonmeshi-story": {
+      "title": "アニメ「ダンジョン飯」公式紹介",
+      "url": "https://delicious-in-dungeon.com/"
+    },
+    "haikyu-overview": {
+      "title": "ハイキュー!! 作品紹介・部数確認資料",
+      "url": "https://haikyu.jp/movie/movie-music/"
+    },
+    "conan-overview": {
+      "title": "名探偵コナン 作品紹介・部数確認資料",
+      "url": "https://www.ytv.co.jp/conan/introduction/"
+    },
+    "aot-overview": {
+      "title": "進撃の巨人 作品紹介・部数確認資料",
+      "url": "https://aot-portal.com/about/"
+    },
+    "oshinoko-overview": {
+      "title": "【推しの子】 作品紹介・部数確認資料",
+      "url": "https://mantan-web.jp/article/20241113dog00m200051000c.html"
+    },
+    "tokyorevengers-overview": {
+      "title": "東京卍リベンジャーズ 作品紹介・部数確認資料",
+      "url": "https://tokyorevengers-ex.com/news/info/811/"
+    },
+    "neverland-overview": {
+      "title": "約束のネバーランド 作品紹介・部数確認資料",
+      "url": "https://prtimes.jp/main/html/rd/p/000000841.000041063.html"
+    },
+    "bluelock-overview": {
+      "title": "ブルーロック 作品紹介・部数確認資料",
+      "url": "https://movie.bluelock-pr.com/"
+    },
+    "kimetsu-overview": {
+      "title": "鬼滅の刃 作品紹介・部数確認資料",
+      "url": "https://kimetsu.com/hashiraten/"
+    },
+    "oishinbo-overview": {
+      "title": "美味しんぼ 作品紹介・部数確認資料",
+      "url": "https://shogakukan-comic.jp/news/34118"
+    },
+    "oshi-crit": {
+      "title": "橋川良寛構成・島田一志／立花もも取材「【推しの子】」最終巻評／Real Sound 2024-12-21",
+      "url": "https://realsound.jp/book/2024/12/post-1878221.html"
+    },
+    "aot-crit": {
+      "title": "キットゥン希美「進撃の巨人」原作・アニメ最終回比較／Real Sound 2023-11-15",
+      "url": "https://realsound.jp/book/2023/11/post-1489089.html"
+    },
+    "tokyo-crit": {
+      "title": "向原康太「東京卍リベンジャーズ」最終回評／Real Sound 2022-11-16",
+      "url": "https://realsound.jp/book/2022/11/post-1183953.html"
+    },
+    "never-crit": {
+      "title": "LUIS FIELD「改変が論争を巻き起こしたアニメ3選」／マグミクス 2023-09-02",
+      "url": "https://magmix.jp/post/180838"
+    },
+    "nodame-crit": {
+      "title": "FRIDAYデジタル「のだめカンタービレ」ドラマ再放送コラム／2020-09-24",
+      "url": "https://friday.kodansha.co.jp/article/135042"
+    },
+    "conan-crit": {
+      "title": "Real Sound「名探偵コナン 隻眼の残像」批評／2025年6月",
+      "url": "https://realsound.jp/movie/2025/06/post-2047571.html"
+    },
+    "blue-crit": {
+      "title": "島田一志「ブルーロック」エゴイズムへの原点回帰／Real Sound 2026-09-03",
+      "url": "https://realsound.jp/book/2026/09/post-2510127.html"
+    },
+    "kimetsu-crit": {
+      "title": "江川資具「鬼滅の刃」最終回評／ロケットニュース24 2020-05-18",
+      "url": "https://rocketnews24.com/2020/05/18/1372021/"
+    },
+    "oishi-crit": {
+      "title": "福島県「美味しんぼ」に関する県の対応／2014-05-12公表・05-28更新",
+      "url": "https://www.pref.fukushima.lg.jp/sec/01010d/20140512.html"
     }
   },
   "lessons": [
@@ -443,7 +575,9 @@
       "sources": [
         "reborn",
         "reborn-count"
-      ]
+      ],
+      "genre": "冒険・バトル",
+      "eligible": true
     },
     {
       "id": "bleach",
@@ -457,7 +591,9 @@
       "question": "技名を伏せても、戦い方から使い手の性格が伝わるか？",
       "sources": [
         "bleach"
-      ]
+      ],
+      "genre": "冒険・バトル",
+      "eligible": true
     },
     {
       "id": "naruto",
@@ -472,7 +608,9 @@
       "sources": [
         "naruto",
         "naruto-count"
-      ]
+      ],
+      "genre": "冒険・バトル",
+      "eligible": true
     },
     {
       "id": "jujutsu",
@@ -487,7 +625,9 @@
       "sources": [
         "jujutsu",
         "jujutsu-count"
-      ]
+      ],
+      "genre": "冒険・バトル",
+      "eligible": true
     },
     {
       "id": "deathnote",
@@ -502,7 +642,9 @@
       "sources": [
         "deathnote",
         "deathnote-count"
-      ]
+      ],
+      "genre": "ミステリー",
+      "eligible": true
     },
     {
       "id": "hunter",
@@ -517,7 +659,9 @@
       "sources": [
         "hunter",
         "hunter-count"
-      ]
+      ],
+      "genre": "冒険・バトル",
+      "eligible": true
     },
     {
       "id": "fate",
@@ -531,6 +675,332 @@
       "question": "勝てば願いが叶うとして、その勝ち方で守りたい理想を傷つけないか？",
       "sources": [
         "fate"
+      ],
+      "genre": "冒険・バトル",
+      "eligible": false
+    },
+    {
+      "id": "hagaren",
+      "title": "鋼の錬金術師",
+      "genre": "冒険・バトル",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "全世界シリーズ8000万部超／スクウェア・エニックス2021年発表",
+      "world": "錬金術と軍、産業、住民の生活がつながる架空世界。",
+      "entry": "失った身体を取り戻そうとする兄弟の旅。",
+      "engine": "個人的な願いを追う道が、国家や技術の使われ方を知る道へつながる。",
+      "borrow": "専門技術を使う職業と、技術の恩恵を受ける生活者を同じ町に置く。",
+      "question": "主人公が回復したいものを、社会全体の問題へどう接続する？",
+      "sources": [
+        "hagaren-overview"
+      ]
+    },
+    {
+      "id": "nodame",
+      "title": "のだめカンタービレ",
+      "genre": "音楽・仕事",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "シリーズ3900万部超／東宝公式舞台紹介の記載値・確認日2026-12-03",
+      "world": "音楽大学、演奏会、練習、住まいなどがある現代。",
+      "entry": "才能の表れ方も生活の仕方も違う二人が出会う。",
+      "engine": "演奏を通して、相手の長所や、自分の望む進路を知っていく。",
+      "borrow": "同じ技能でも、得意な工程と苦手な工程を人物ごとに変える。",
+      "question": "才能の差を説明せず、共同作業のどの瞬間に見せる？",
+      "sources": [
+        "nodame-overview",
+        "nodame-story"
+      ]
+    },
+    {
+      "id": "chihaya",
+      "title": "ちはやふる",
+      "genre": "スポーツ・競技",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "累計2900万部超／日本テレビ公式原作紹介・確認日2026-12-03",
+      "world": "競技かるた、学校、部活動と家庭がつながる現代。",
+      "entry": "競技との出会いから、仲間と目標を育てる。",
+      "engine": "個人の技量と団体の組合せが、勝ちたい理由を変えていく。",
+      "borrow": "一対一の強さと、チームに必要な役割を別々に作る。",
+      "question": "仲間の勝利が、自分の悔しさにもなる関係を描ける？",
+      "sources": [
+        "chihaya-overview"
+      ]
+    },
+    {
+      "id": "fruits",
+      "title": "フルーツバスケット",
+      "genre": "恋愛・家族",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "全世界コミックス3000万部超／アニメ公式紹介・確認日2026-12-03",
+      "world": "学校や家庭の日常に、十二支の呪いを抱える家族が重なる。",
+      "entry": "居場所を失った少女が、ある一族と暮らし始める。",
+      "engine": "人との出会いが、家庭の中で当たり前だった関係の見直しにつながる。",
+      "borrow": "外から来た人物に、家の不文律を生活の小さな場面で発見させる。",
+      "question": "その家の優しさと息苦しさは、どんな日課に表れる？",
+      "sources": [
+        "fruits-overview"
+      ]
+    },
+    {
+      "id": "spacebrothers",
+      "title": "宇宙兄弟",
+      "genre": "音楽・仕事",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "累計3500万部超・電子含む／作品公式2026年7月時点",
+      "world": "宇宙開発を職業にする人々と、それを支える地上の生活。",
+      "entry": "昔の夢を、成人してからもう一度目指す兄弟。",
+      "engine": "選抜や訓練の課題が、技術だけでなくチームでの判断や人柄を見せる。",
+      "borrow": "修行に具体的な仕事の課題を置き、協力の仕方で人物を描く。",
+      "question": "技能が高い人と、一緒に働きたい人の評価が割れる場面は？",
+      "sources": [
+        "spacebrothers-overview"
+      ]
+    },
+    {
+      "id": "yotsuba",
+      "title": "よつばと！",
+      "genre": "日常・コメディ",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "国内1500万部＋海外350万部超／KADOKAWA 2025年発表",
+      "world": "買い物、外出、近所付き合いがある身近な現代。",
+      "entry": "子どもが、周囲の物や人に初めて出会う。",
+      "engine": "大人には当然の出来事を、まだ知らない人の視点で面白くする。",
+      "borrow": "能力も事件も加えず、人物が道具を初めて使う場面を書く。",
+      "question": "その世界の当たり前を、子どもや旅人は何と勘違いする？",
+      "sources": [
+        "yotsuba-overview"
+      ]
+    },
+    {
+      "id": "kimitodo",
+      "title": "君に届け",
+      "genre": "恋愛・家族",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "累計3600万部・紙＋電子／Production I.G 2023年発表",
+      "world": "学校、友人、噂、日々の会話が関係を作る。",
+      "entry": "外見から誤解されていた少女が、人とつながっていく。",
+      "engine": "伝えたつもりの気持ちと、相手に届いた意味の差を丁寧に追う。",
+      "borrow": "戦闘の外で、返事を待つ時間や呼び方の変化を関係の進展にする。",
+      "question": "同じ言葉を二人が違う意味で受け取る、自然な理由は何か？",
+      "sources": [
+        "kimitodo-overview",
+        "kimitodo-story"
+      ]
+    },
+    {
+      "id": "frieren",
+      "title": "葬送のフリーレン",
+      "genre": "冒険・バトル",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "コミックス累計3500万部超／アニメ公式紹介・確認日2026-12-03",
+      "world": "旅、町での用事、時間の流れがあるファンタジー世界。",
+      "entry": "大きな冒険が終わったあと、仲間を知ろうと旅をする。",
+      "engine": "過去の何気ない行為が、時間を経て別の意味を持つ。",
+      "borrow": "後日になって大切さが分かる、ささやかな贈り物や約束を置く。",
+      "question": "今は通り過ぎる一言を、何年後にどう思い出す？",
+      "sources": [
+        "frieren-overview"
+      ]
+    },
+    {
+      "id": "kusuri",
+      "title": "薬屋のひとりごと",
+      "genre": "ミステリー",
+      "eligible": true,
+      "scope": "小説・漫画を含むシリーズ・1000万部超確認",
+      "circulation": "シリーズ4000万部超／2025年発表・原作小説とコミカライズ等を含むシリーズ値",
+      "world": "後宮の仕事や身分、人間関係の中で謎が起きる。",
+      "entry": "薬の知識を持つ主人公が、周囲の異変を調べる。",
+      "engine": "専門知識で見える手掛かりと、立場のため言いにくい事情が交差する。",
+      "borrow": "知っているから解ける問題と、知っていても言えない問題を重ねる。",
+      "question": "真相を明かすことが、誰の暮らしを危うくする？",
+      "sources": [
+        "kusuri-overview",
+        "kusuri-story"
+      ]
+    },
+    {
+      "id": "goldenkamuy",
+      "title": "ゴールデンカムイ",
+      "genre": "歴史・文化",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "全31巻シリーズ3100万部超／アニメ公式紹介・確認日2026-12-03",
+      "world": "歴史、狩猟、食、文化、土地が争奪戦を支える。",
+      "entry": "目的の違う人々が、埋蔵金を巡って動く。",
+      "engine": "一緒に食べて生き延びる関係が、利害による同盟と交差する。",
+      "borrow": "旅の食事に、その土地の知識と人物同士の距離を同時に出す。",
+      "question": "協力して食べた相手を、次の目的地でも信頼できる？",
+      "sources": [
+        "goldenkamuy-overview"
+      ]
+    },
+    {
+      "id": "dungeonmeshi",
+      "title": "ダンジョン飯",
+      "genre": "冒険・食",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "シリーズ1400万部超・デジタル含む／2024年公式関連発表",
+      "world": "迷宮を、空腹や食材、調理の必要がある生活の場として見る。",
+      "entry": "救出へ急ぐ一行が、迷宮の生物を食べて進む。",
+      "engine": "生き物の形や習性を、敵としての強さだけでなく食の観点から理解する。",
+      "borrow": "架空生物を、住民がどう避け、育て、保存し、食べるかまで考える。",
+      "question": "戦う相手を、仕事や食事の側から見ると何が変わる？",
+      "sources": [
+        "dungeonmeshi-overview",
+        "dungeonmeshi-story"
+      ]
+    },
+    {
+      "id": "haikyu",
+      "title": "ハイキュー!!",
+      "genre": "スポーツ・競技",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "コミックス累計7500万部超／アニメ公式記載値・確認日2026-12-03",
+      "world": "学校、練習、対外試合を積み重ねる高校バレーボール。",
+      "entry": "弱点を持つ選手が、相棒やチームと出会う。",
+      "engine": "個人の強みを、チームの連携で活かす。相手にも積み重ねがある。",
+      "borrow": "強みを一つ持つ人物を、別の強みを持つ相棒と組ませる。",
+      "question": "単独なら弱点になる性質を、誰と組むと武器にできる？",
+      "sources": [
+        "haikyu-overview"
+      ]
+    },
+    {
+      "id": "conan",
+      "title": "名探偵コナン",
+      "genre": "ミステリー",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "コミックス全世界2億7000万部超／読売テレビ公式記載値・確認日2026-12-03",
+      "world": "探偵、学校、家庭、警察がある社会で事件を追う。",
+      "entry": "身体が小さくなった高校生探偵が、正体を隠して推理する。",
+      "engine": "推理を進める能力と、それを表に出せない立場のずれが場面を作る。",
+      "borrow": "強い能力を持つ人物に、能力を公に使えない事情を与える。",
+      "question": "真相を知っている人が、別の人に気づかせる必要があるとしたら？",
+      "sources": [
+        "conan-overview"
+      ]
+    },
+    {
+      "id": "aot",
+      "title": "進撃の巨人",
+      "genre": "冒険・バトル",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "漫画の全世界累計1億4000万部超／公式ポータル2024年時点",
+      "world": "壁内の暮らしと軍隊から、世界の見え方が広がる。",
+      "entry": "家と家族を失った少年が、巨人との戦いへ進む。",
+      "engine": "新しい情報が、敵味方や自由についての理解を変えていく。",
+      "borrow": "新しい土地の説明を、既に知る事件の意味が変わる情報として出す。",
+      "question": "真相を知った後でも、主人公は同じ目的を同じ方法で追える？",
+      "sources": [
+        "aot-overview"
+      ]
+    },
+    {
+      "id": "oshinoko",
+      "title": "【推しの子】",
+      "genre": "芸能・仕事",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "シリーズ2000万部以上／MANTANWEB 2024年11月14日報道",
+      "world": "芸能の仕事、世間の視線、家族の事情が重なる。",
+      "entry": "芸能界への関わりが、個人的な秘密や目的と結びつく。",
+      "engine": "公のイメージと内面の差を、仕事の現場や関係者の視点で見せる。",
+      "borrow": "英雄の公的な評判と、家庭や職場での素顔に差を置く。",
+      "question": "大勢には称賛される行動を、近くの一人はどう受け止める？",
+      "sources": [
+        "oshinoko-overview"
+      ]
+    },
+    {
+      "id": "tokyorevengers",
+      "title": "東京卍リベンジャーズ",
+      "genre": "青春・サスペンス",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "コミックス7000万部超／公式展覧会2023年12月19日発表",
+      "world": "不良たちの関係と、過去・現在のつながりを追う社会。",
+      "entry": "大切な相手の未来を変えるため、過去で行動する。",
+      "engine": "一人を助ける選択が、関係と未来を変える。",
+      "borrow": "ある人物への小さな介入が、集団の後の行動にどう残るか考える。",
+      "question": "今の問題を解決すると、別の誰の未来が変わる？",
+      "sources": [
+        "tokyorevengers-overview"
+      ]
+    },
+    {
+      "id": "neverland",
+      "title": "約束のネバーランド",
+      "genre": "青春・サスペンス",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "世界累計4200万部超／舞台公式主催者2026年発表",
+      "world": "子どもたちが暮らす施設から、外の世界の仕組みへ視野が広がる。",
+      "entry": "平穏だと思っていた生活に、重大な秘密があると知る。",
+      "engine": "知識や年齢、信頼できる相手の違いが脱出の難しさになる。",
+      "borrow": "同じ家のルールを、守られている時と逃げたい時の二通りで見せる。",
+      "question": "安全のためにあると信じた習慣は、別の目的に使われていないか？",
+      "sources": [
+        "neverland-overview"
+      ]
+    },
+    {
+      "id": "bluelock",
+      "title": "ブルーロック",
+      "genre": "スポーツ・競技",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "原作コミックス3000万部超／2024年映画公式紹介",
+      "world": "選抜されたストライカーが、特殊な育成環境で競い合う。",
+      "entry": "世界一を目指す競争で、自分の武器を探す。",
+      "engine": "同じチームの協力と、主役になりたい欲求がぶつかる。",
+      "borrow": "協力すれば任務は成功するが、個人の評価は下がる状況を置く。",
+      "question": "仲間の成功を喜ぶ気持ちと、自分が選ばれたい気持ちをどう並べる？",
+      "sources": [
+        "bluelock-overview"
+      ]
+    },
+    {
+      "id": "kimetsu",
+      "title": "鬼滅の刃",
+      "genre": "冒険・バトル",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "全23巻累計1億5000万部超／公式展示サイト記載値・確認日2026-12-03",
+      "world": "家族の生活から始まり、鬼と戦う専門家の世界へ入る。",
+      "entry": "妹を救うために、戦い方を学び旅へ出る。",
+      "engine": "救いたい一人が明確で、修行や出会いがその願いにつながる。",
+      "borrow": "巨大な敵を作る前に、主人公が今日守る相手を一人決める。",
+      "question": "長い戦いの目的を、日常の小さな願いとして言い直せる？",
+      "sources": [
+        "kimetsu-overview"
+      ]
+    },
+    {
+      "id": "oishinbo",
+      "title": "美味しんぼ",
+      "genre": "食・仕事",
+      "eligible": true,
+      "scope": "漫画・1000万部超確認",
+      "circulation": "累計1億3500万部超／小学館2022年1月1日発表",
+      "world": "新聞社の企画を軸に、食文化と人間関係を訪ねる。",
+      "entry": "食の知識を持つ記者たちが、メニュー作りに取り組む。",
+      "engine": "専門分野の対決に、家族や仕事上の関係が重なる。",
+      "borrow": "料理や工芸の判断が、その人の価値観を表す対決を作る。",
+      "question": "同じ品物を良いとする理由が、人によってどう違う？",
+      "sources": [
+        "oishinbo-overview"
       ]
     }
   ],
@@ -601,6 +1071,94 @@
       ],
       "observation": "最初に知っている場所や関係を足場として、別の組織や領域が見えてくる。",
       "exercise": "最初の町で理解できる法則を二つ決め、次の領域で変わる部分を一つに絞る。"
+    },
+    {
+      "id": "cross-misread",
+      "title": "言葉が届くまでの距離を、事件にする",
+      "works": [
+        "kimitodo",
+        "nodame",
+        "fruits"
+      ],
+      "observation": "同じ言葉や行為を、経験の違う相手が別の意味で受け取る。関係の変化自体を追う面白さがある。",
+      "exercise": "謝罪のつもりの行動が、相手には距離を取る合図に見える場面を二人の視点で書く。"
+    },
+    {
+      "id": "cross-expertise",
+      "title": "専門技能に、人柄が出る課題を置く",
+      "works": [
+        "spacebrothers",
+        "nodame",
+        "kusuri"
+      ],
+      "observation": "技能を説明するだけでなく、共同作業、失敗、周囲への伝え方から人物が見えてくる。",
+      "exercise": "能力の試験を、初対面の人と協力して道具を修理する課題に置き換える。"
+    },
+    {
+      "id": "cross-ordinary",
+      "title": "初めて見る人の目で、いつもの暮らしを発見する",
+      "works": [
+        "yotsuba",
+        "dungeonmeshi",
+        "goldenkamuy"
+      ],
+      "observation": "慣れた人には当然の作業を、知らない人に説明する過程が世界の具体性になる。",
+      "exercise": "新入りに一食を用意させ、買い方や調理の一つだけで戸惑わせる。"
+    },
+    {
+      "id": "cross-team",
+      "title": "個人の勝利と、共同の成功をずらす",
+      "works": [
+        "haikyu",
+        "chihaya",
+        "bluelock"
+      ],
+      "observation": "同じ試合の中でも、選手ごとに達成したいことや評価される役割が違う。",
+      "exercise": "班の仕事は成功したが、自分は役割を失った人物の帰り道を書く。"
+    },
+    {
+      "id": "cross-hindsight",
+      "title": "時間が過ぎてから、行為の意味が変わる",
+      "works": [
+        "frieren",
+        "tokyorevengers",
+        "aot"
+      ],
+      "observation": "後の経験や情報から、以前の一言や選択を違う意味で受け取り直す。",
+      "exercise": "序盤に渡した道具を、後半では使わずに返す場面を作る。"
+    },
+    {
+      "id": "cross-knowledge",
+      "title": "正体を知っても、すぐ公にはできない",
+      "works": [
+        "conan",
+        "kusuri",
+        "deathnote"
+      ],
+      "observation": "情報を持つことと、立場や証拠のためそれを示せることには差がある。",
+      "exercise": "真相を言えば自分の秘密も明かすことになる場面で、別の伝え方を考える。"
+    },
+    {
+      "id": "cross-daily-cost",
+      "title": "大きな目的を、食事や暮らしの負担へ接続する",
+      "works": [
+        "dungeonmeshi",
+        "oishinbo",
+        "spacebrothers"
+      ],
+      "observation": "目標へ進むためにも、食べる、働く、道具を整える日常の行為が必要になる。",
+      "exercise": "遠征予算を一つ減らし、人物の誰が何を工夫するか書く。"
+    },
+    {
+      "id": "cross-discovery",
+      "title": "新しい情報が、過去の見方を変える",
+      "works": [
+        "aot",
+        "neverland",
+        "hagaren"
+      ],
+      "observation": "舞台が広がることと、これまでの制度や事件の意味が変わることを結びつける。",
+      "exercise": "次の町で初めて知った事実により、故郷の習慣を一つ読み直させる。"
     }
   ],
   "criticism": [
@@ -617,7 +1175,8 @@
       "exercise": "今の一手を「誰が・何を・なぜできたか」で一文にする。専門語はその後に戻す。",
       "sources": [
         "dense"
-      ]
+      ],
+      "workId": "jujutsu"
     },
     {
       "id": "after-explanation",
@@ -632,7 +1191,8 @@
       "exercise": "決着後の二場面を「説明→余韻」「余韻→説明」の二通りで並べる。",
       "sources": [
         "debrief"
-      ]
+      ],
+      "workId": "jujutsu"
     },
     {
       "id": "ending-expectation",
@@ -647,7 +1207,8 @@
       "exercise": "重要人物一人について「本人の願い」「物語上の役割」「読者が待つ場面」を分けて書く。",
       "sources": [
         "ending"
-      ]
+      ],
+      "workId": "jujutsu"
     },
     {
       "id": "missing-context",
@@ -662,7 +1223,8 @@
       "exercise": "説明を省いた場面を一つ選び、その省略が余白として働くか、因果の理解を難しくするか確かめる。",
       "sources": [
         "bleach-fill"
-      ]
+      ],
+      "workId": "bleach"
     },
     {
       "id": "adaptation-contract",
@@ -677,6 +1239,215 @@
       "exercise": "自作の読者が次章に期待しそうなものを三つ書き、新展開でどう応えるか決める。",
       "sources": [
         "adaptation"
+      ],
+      "workId": "deathnote"
+    },
+    {
+      "id": "oshi-emotion",
+      "workId": "oshinoko",
+      "work": "【推しの子】",
+      "title": "結末までの速さと、気持ちを受け止める時間",
+      "scope": "漫画最終巻の構成への批評",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "橋川良寛構成・島田一志／立花もも取材「【推しの子】」最終巻評／Real Sound 2024-12-21",
+      "claim": "島田一志氏は、終盤で人物の心情や残された人々の描写が短縮されたという批判に理解を示しつつ、謎が解けた後に展開を速める事情も論じる。",
+      "other": "結末の形だけでなく、その結末に至る判断と残る人の気持ちを何場面で見せたかを検討する。",
+      "application": "事件の解決と、当事者がそれを受け止める場面を一つずつ置く。",
+      "exercise": "最終章の出来事を五つ並べ、人物が気持ちを変える時間がどこにあるか印をつける。",
+      "sources": [
+        "oshi-crit"
+      ]
+    },
+    {
+      "id": "oshi-choice",
+      "workId": "oshinoko",
+      "work": "【推しの子】",
+      "title": "望んだ結末でなくても、人物の選択を理解できるか",
+      "scope": "漫画最終巻の人物解釈への賛否",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "橋川良寛構成・島田一志／立花もも取材「【推しの子】」最終巻評／Real Sound 2024-12-21",
+      "claim": "立花もも氏は主人公の選択に苦しさを感じながらも、以前の生の自我や、守りたい相手への思いから理解する読みを示している。",
+      "other": "好ましい結果か、その人物にとって筋の通った行動か、という評価軸を分けて考えられる。",
+      "application": "悲劇的な選択を書く時、本人がその方法を選びそうだと読める行動を前に置く。",
+      "exercise": "主人公に別の選択肢を三つ挙げ、それぞれを本人が捨てる理由を、場面の中の行為で示す。",
+      "sources": [
+        "oshi-crit"
+      ]
+    },
+    {
+      "id": "aot-ethics",
+      "workId": "aot",
+      "work": "進撃の巨人",
+      "title": "共感が、行為への賛同に見える危険",
+      "scope": "原作漫画とアニメ最終回の台詞比較",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "キットゥン希美「進撃の巨人」原作・アニメ最終回比較／Real Sound 2023-11-15",
+      "claim": "キットゥン希美氏は、アニメでは大規模な加害への否定や罪の重さが、原作より明確に表れると分析する。",
+      "other": "加害した人物を理解する台詞と、行為を評価する台詞を、読み手がどう受け取るかを確認できる。",
+      "application": "悪事をした人物に寄り添う場面で、被害を受けた側の事実や視点も描く。",
+      "exercise": "味方を慰める台詞を一つ書き、被害者が同じ場にいたらどう聞こえるかを別の視点で書く。",
+      "sources": [
+        "aot-crit"
+      ]
+    },
+    {
+      "id": "aot-aftermath",
+      "workId": "aot",
+      "work": "進撃の巨人",
+      "title": "英雄になる計画と、その後を生きる人",
+      "scope": "原作漫画とアニメのエピローグ比較",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "キットゥン希美「進撃の巨人」原作・アニメ最終回比較／Real Sound 2023-11-15",
+      "claim": "同記事は、アニメで残された人々が背負う役割や和平への厳しさも描かれ、主人公の構想の成果がより否定的に見えると読む。",
+      "other": "主人公の計画が成功したという説明だけでは、他の人が引き受ける後始末を捉えきれない。",
+      "application": "主人公が去った後の翌週や翌年を、別の当事者から一場面描く。",
+      "exercise": "主人公の成功で新しく仕事が増えた人、失った人、責任を持つ人を一人ずつ書く。",
+      "sources": [
+        "aot-crit"
+      ]
+    },
+    {
+      "id": "tokyo-speed",
+      "workId": "tokyorevengers",
+      "work": "東京卍リベンジャーズ",
+      "title": "急いで幸福に着地すると、過程は足りるか",
+      "scope": "漫画最終回までの展開速度への賛否",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "向原康太「東京卍リベンジャーズ」最終回評／Real Sound 2022-11-16",
+      "claim": "向原康太氏は、急速に好転する終盤を打ち切りのようだと感じる読者の反応を紹介しつつ、目的達成後の道のりを詳述する必要性を問い直している。",
+      "other": "省略が気持ちよい部分と、感情の納得に必要な部分を分けて点検する。",
+      "application": "エピローグで変化した結果に加え、最も大きな関係変化だけは途中の行為を見せる。",
+      "exercise": "幸福な結果を三つ書き、そのうち一つだけ、成立する途中の二場面を書き足す。",
+      "sources": [
+        "tokyo-crit"
+      ]
+    },
+    {
+      "id": "tokyo-promise",
+      "workId": "tokyorevengers",
+      "work": "東京卍リベンジャーズ",
+      "title": "終盤を蛇足と感じる読者との、目的のずれ",
+      "scope": "漫画の大きな決着の後に続いた展開への評価",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "向原康太「東京卍リベンジャーズ」最終回評／Real Sound 2022-11-16",
+      "claim": "同記事は、ある対立の決着後を蛇足と見る反応を紹介する一方、作者のインタビューと作品名を踏まえ、最後の共同のリベンジが予定された目的だったと論じる。",
+      "other": "作者が考える最終目標と、読者がひと区切りと感じる場所の違いを確認する材料になる。",
+      "application": "大きな対立を終えた時点で、残る目的を人物の行動として示す。",
+      "exercise": "一つの事件が終わった直後に、主人公が次へ進む理由を、まだ帰れない相手との会話で書く。",
+      "sources": [
+        "tokyo-crit"
+      ]
+    },
+    {
+      "id": "never-cut",
+      "workId": "neverland",
+      "work": "約束のネバーランド",
+      "title": "出来事を残しても、関係を育てる場面が消える",
+      "scope": "アニメ第2期の省略・改変への批判報道",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "LUIS FIELD「改変が論争を巻き起こしたアニメ3選」／マグミクス 2023-09-02",
+      "claim": "マグミクスの記事は、原作の人物やエピソードの省略により、原作で感動した場面の印象も変わったとする反応を紹介している。",
+      "other": "筋を要約する時、人物への信頼が生まれた場面まで落としていないか確かめる。",
+      "application": "重要な再会の前に、その相手を待ちたいと思う理由を見せる。",
+      "exercise": "短くした章から、情報を伝える場面と関係を育てる場面を一つずつ残す。",
+      "sources": [
+        "never-crit"
+      ]
+    },
+    {
+      "id": "never-compress",
+      "workId": "neverland",
+      "work": "約束のネバーランド",
+      "title": "完結を急ぐ時、何を削るか",
+      "scope": "アニメ第2期の展開速度への批判報道",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "LUIS FIELD「改変が論争を巻き起こしたアニメ3選」／マグミクス 2023-09-02",
+      "claim": "同記事は、扱う原作の範囲に対してアニメの話数が少なく、駆け足だとする批判と、最後まで描かれたことを評価する反応の両方を紹介する。",
+      "other": "終点へ到達することと、その途中を追えることを別々の目標として検討する。",
+      "application": "全事件を同じ長さで残す代わりに、人物の決断を変える事件へ時間を配る。",
+      "exercise": "一章を半分の長さにすると仮定し、残す場面を「次の選択を変えるか」で選ぶ。",
+      "sources": [
+        "never-crit"
+      ]
+    },
+    {
+      "id": "nodame-slapstick",
+      "workId": "nodame",
+      "work": "のだめカンタービレ",
+      "title": "誇張したギャグが、別の時代には違って見える",
+      "scope": "ドラマ再放送時に取り上げられた暴力・セクハラ表現",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "FRIDAYデジタル「のだめカンタービレ」ドラマ再放送コラム／2020-09-24",
+      "claim": "FRIDAYのコラムは、再放送に際して原作者が暴力やセクハラ場面への注意を発信したことに触れ、実写での原作再現も論じている。",
+      "other": "誇張した行為が笑いになる条件や、登場人物が不快に感じる境界は、読む人と時代によって変わり得る。",
+      "application": "やり取りの笑いを、身体への攻撃、地位の差、言葉の勘違いのどこから作るか見直す。",
+      "exercise": "既存のギャグ一つを、立場の弱い側の視点で書き、その後にも対等に話せる関係が見えるか確かめる。",
+      "sources": [
+        "nodame-crit"
+      ]
+    },
+    {
+      "id": "conan-focus",
+      "workId": "conan",
+      "work": "名探偵コナン",
+      "title": "看板にした人物へ、決着を任せられているか",
+      "scope": "劇場アニメ「隻眼の残像」の毛利小五郎の役割に関する批評",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "Real Sound「名探偵コナン 隻眼の残像」批評／2025年6月",
+      "claim": "Real Soundの記事は作品の好評とともに小五郎の役割の惜しさを論じ、謎解きよりアクションや人間ドラマが前に出る構成への受け止めも検討する。",
+      "other": "宣伝や序盤で期待を集めた人物に、後半でどんな選択と活躍が与えられたかを見る。",
+      "application": "脇役を主役にする章では、本人にしかできない判断を決着の一部に置く。",
+      "exercise": "その章の中心人物を外しても同じ決着になるか考え、本人だから変わる一手を一つ作る。",
+      "sources": [
+        "conan-crit"
+      ]
+    },
+    {
+      "id": "blue-drift",
+      "workId": "bluelock",
+      "work": "ブルーロック",
+      "title": "初期の面白さと、成長で変わる関係の衝突",
+      "scope": "漫画40巻とエゴイズムをめぐる批評",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "島田一志「ブルーロック」エゴイズムへの原点回帰／Real Sound 2026-09-03",
+      "claim": "島田一志氏は、初期の魅力を自己の勝利へ向かうエゴイズムに見いだし、後の友情的な感情との違いと、原点へ戻る展開を論じる。",
+      "other": "人物が変わることと、作品が約束した体験を続けることを両立できるか検討する。",
+      "application": "仲間と親しくなった後も、同じ賞や役割を争う欲望を残す。",
+      "exercise": "仲間を助けたいが自分が評価されたい場面を作り、どちらも本音に見える二つの行動を書く。",
+      "sources": [
+        "blue-crit"
+      ]
+    },
+    {
+      "id": "kimetsu-epilogue",
+      "workId": "kimetsu",
+      "work": "鬼滅の刃",
+      "title": "遠い未来の幸福と、当人たちの余韻",
+      "scope": "漫画最終話の時代転換への賛否",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "江川資具「鬼滅の刃」最終回評／ロケットニュース24 2020-05-18",
+      "claim": "江川資具氏は、舞台を現代へ移した最終話に初めは違和感を覚え、その後、登場人物への愛情として受け止め直したと記している。",
+      "other": "遠い未来を示す終わり方が、戦った人々のその後を見たい期待へどう応えるか考える。",
+      "application": "現在の人物の決着と、後世に残った結果を、読者に渡す順番で比べる。",
+      "exercise": "同じ物語に、主人公の翌朝で終える版と百年後の日常で終える版を三行ずつ書く。",
+      "sources": [
+        "kimetsu-crit"
+      ]
+    },
+    {
+      "id": "oishi-authority",
+      "workId": "oishinbo",
+      "work": "美味しんぼ",
+      "title": "専門家の言葉が、作品の断定に見える時",
+      "scope": "漫画表現に対する自治体の公式抗議",
+      "level": "終盤・作品の内容に触れる",
+      "voice": "福島県「美味しんぼ」に関する県の対応／2014-05-12公表・05-28更新",
+      "claim": "福島県は、作中の特定個人の見解が地域全体の現状のような印象を与え、不安や産業への影響を招きかねないと抗議した。",
+      "other": "専門知識を持つ登場人物の発言が、作者や作品全体の結論として受け取られる可能性を検討する。",
+      "application": "人物の推測、確認された事実、未確認の部分が、場面の中で見分けられるか点検する。",
+      "exercise": "専門家が断定する台詞を一つ選び、何を確認してそう言うのか、別の立場は何を確認できていないか書く。",
+      "sources": [
+        "oishi-crit"
       ]
     }
   ]

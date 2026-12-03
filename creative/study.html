@@ -47,16 +47,22 @@
   </section>
   <section id="works-room">
     <h2>作品の仕組みを比べる</h2>
-    <p>ジャンプ漫画6作品の1000万部超を資料で確認し、Fate/stay nightも比較参考に加えました。部数は資料公表時点の発行部数です。</p>
+    <p>恋愛・音楽・仕事・スポーツ・日常・歴史・ミステリーも横断します。発行部数は資料公表時点の数値で、集計範囲を作品ごとに記載しています。薬屋のひとりごとは小説・漫画を含むシリーズ集計です。</p>
+    <p id="work-coverage" role="status"></p>
+    <label>ジャンル<select id="work-genre"><option value="">すべて</option></select></label>
+    <label>作品を探す<input id="work-search" type="search" placeholder="作品名で検索"></label>
     <label>作品<select id="work" disabled></select></label>
+    <p id="work-count" role="status"></p>
     <article id="work-detail"></article>
     <h3>共通点を試す</h3>
-    <p class="muted">6作品を比較した、この部屋の分析です。描き方の共通点を取り出して、自分の場面で確かめます。</p>
+    <p class="muted">複数ジャンルを比較した、この部屋の分析仮説です。販売部数の原因を断定するものではありません。描き方の共通点を取り出して、自分の場面で確かめます。</p>
     <div id="patterns"></div>
   </section>
   <section id="criticism-room">
     <h2>批評から学ぶ</h2>
     <p>執筆者・対象の媒体・評価の論点を添えています。各項目を開くと、終盤や結末に触れる教材が読めます。</p>
+    <label>批評の対象作品<select id="criticism-work"><option value="">すべて</option></select></label>
+    <p id="criticism-count" role="status"></p>
     <div id="criticism"></div>
     <label>批評を自作で検証する<textarea id="critique-draft" rows="4" placeholder="読みにくくなる条件は何か。自分の原稿でどこを直すか。"></textarea></label>
     <button id="save-critique" type="button">検証メモを保存</button>
