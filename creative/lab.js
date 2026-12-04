@@ -90,6 +90,7 @@ function showCard(idea) {
   $('card').hidden = false;
   $('field-name').textContent = idea.field;
   $('title').textContent = idea.title;
+  $('cross-base').textContent = '元の題材　' + idea.title;
   $('card-choice').value = idea.id;
   const timeline = Array.isArray(idea.timeline) ? idea.timeline : [];
   $('history').hidden = !timeline.length;
@@ -146,7 +147,11 @@ async function loadFeed() {
       ...ideas.map(idea => new Option(idea.field + ' ／ ' + idea.title, idea.id)));
     $('partner').disabled = false;
     $('random-partner').disabled = ideas.length < 2;
-    showCard(ideas[0]);
+    const requested = new URLSearchParams(location.search).get('card');
+    showCard(ideas.find(idea => idea.id === requested) || ideas[0]);
+    if (location.hash === '#cross' || location.hash === '#trial') {
+      $(location.hash.slice(1)).scrollIntoView();
+    }
   } catch {
     $('updated').textContent = 'カードを読み込めませんでした。';
     $('latest').textContent = '読み込み直す';

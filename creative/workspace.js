@@ -3,9 +3,9 @@
 
   const tabs = [
     ['home', '⌂', 'ホーム'],
-    ['explore', '✦', '発想を探す'],
-    ['notes', '✎', '設定・メモ'],
-    ['build', '◇', '組み立てる']
+    ['explore', '✦', '発想棚'],
+    ['build', '◇', '作業中'],
+    ['notes', '✎', '設定']
   ];
   const labels = {
     'shelf.html': '好みが育つ発想棚',
@@ -28,7 +28,7 @@
   navigation.setAttribute('aria-label', 'Creative Tools');
   for (const [key, icon, label] of tabs) {
     const link = document.createElement('a');
-    link.href = key === 'home' ? './index.html' : './index.html#' + key;
+    link.href = key === 'explore' ? './shelf.html' : key === 'home' ? './index.html' : './index.html#' + key;
     link.dataset.destination = key;
     link.innerHTML = '<span aria-hidden="true">' + icon + '</span>' + label;
     navigation.append(link);
@@ -50,7 +50,17 @@
     const button = document.querySelector('#workspace-resume');
     if (!button) return;
     let destination;
-    try { destination = localStorage.getItem(storageKey); } catch {}
+    try {
+      const quest = JSON.parse(localStorage.getItem('creative-idea-quest-v1') || 'null');
+      const summary = document.querySelector('#quest-summary');
+      if (typeof quest?.topic === 'string' && quest.topic) {
+        if (summary) summary.textContent = quest.topic;
+        button.href = './quest.html';
+        button.textContent = 'Idea Questの続きから';
+        return;
+      }
+      destination = localStorage.getItem(storageKey);
+    } catch {}
     const label = destination?.startsWith('#')
       ? Object.hasOwn(noteLabels, destination.slice(1)) && noteLabels[destination.slice(1)]
       : Object.hasOwn(labels, destination) && labels[destination];
@@ -70,5 +80,25 @@
     updateResume();
   });
   window.addEventListener('pageshow', updateResume);
+  const daily = document.querySelector('#daily-inspiration');
+  if (daily) {
+    fetch('./lab-feed.json')
+      .then(response => {
+        if (!response.ok) throw new Error('Feed unavailable');
+        return response.json();
+      })
+      .then(({ideas}) => {
+        const cards = Array.isArray(ideas)
+          ? ideas.filter(card => card?.id && card.title && card.field) : [];
+        if (!cards.length) return;
+        const now = new Date();
+        const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+        const card = cards[day % cards.length];
+        daily.href = './shelf.html?card=' + encodeURIComponent('idea:' + card.id);
+        document.querySelector('#daily-title').textContent = card.title;
+        document.querySelector('#daily-field').textContent = card.field;
+      })
+      .catch(() => {});
+  }
   window.dispatchEvent(new Event('workspace-ready'));
 })();

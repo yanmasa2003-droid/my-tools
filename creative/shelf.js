@@ -72,7 +72,7 @@ function filterEntries() {
 function renderReaction() {
   const r=reaction(selected.id), reasons=Array.isArray(r.reasons)?r.reasons:[];
   $('reasons').replaceChildren(...REASONS.map(t=>{const b=el('button',t);b.setAttribute('aria-pressed',String(reasons.includes(t)));b.onclick=()=>changeReaction('reason',t);return b;}));
-  $('favorite').setAttribute('aria-pressed',String(!!r.saved));$('favorite').textContent=r.saved?'棚に残しました':'棚に残す';
+  $('favorite').setAttribute('aria-pressed',String(!!r.saved));$('favorite').textContent=r.saved?'気になるに保存済み':'気になる';
   $('less').setAttribute('aria-pressed',String(!!r.less));$('less').textContent=r.less?'控えめを取り消す':'今は控えめに';
 }
 function changeReaction(key,value) {
@@ -84,11 +84,16 @@ function changeReaction(key,value) {
   renderReaction();renderRecommendations();filterEntries();
 }
 function openEntry(e) {
-  selected=e;$('reading').hidden=false;$('reading-kind').textContent=e.kind;$('reading-title').textContent=e.title;$('reading-field').textContent=e.field;
+  selected=e;
+  $('quest-feedback').textContent='';
+  const mix=$('mix-card');
+  mix.hidden=!e.id.startsWith('idea:');
+  if(!mix.hidden) mix.href='./lab.html?card='+encodeURIComponent(e.id.slice(5))+'#cross';
+  $('reading').hidden=false;$('reading-kind').textContent=e.kind;$('reading-title').textContent=e.title;$('reading-field').textContent=e.field;
   $('reading-body').replaceChildren(...e.parts.flatMap(([h,t])=>[el('h3',h),el('p',t)]));
   $('reading-sources').replaceChildren(el('h3','出典・関連資料'));
   for(const s of e.sources){if(!s || !/^https:\/\//i.test(s.url))continue;const a=el('a',s.title);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';$('reading-sources').append(a);}
-  const a=el('a','元の部屋で続きを見る');a.href=e.href;$('origin').replaceChildren(a);$('reaction-status').textContent='';renderReaction();$('reading').scrollIntoView({behavior:'smooth',block:'start'});
+  const a=el('a','元の部屋で続きを見る');a.href=e.href;$('origin').replaceChildren(...(e.id.startsWith('idea:')?[]:[a]));$('reaction-status').textContent='';renderReaction();$('reading').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function normalize(feed,study) {
   const sources=ids=>(ids||[]).map(id=>study.sources[id]).filter(Boolean);
@@ -112,10 +117,26 @@ async function load() {
     $('load-status').textContent=entries.length+'件の発想素材 ／ カード '+(feed?.updated||'未読込')+'・勉強部屋 '+(study?.updated||'未読込')+' 更新';
     if(!feed||!study){$('load-status').textContent+='（一部を読み込めませんでした。再読み込みできます）';$('reload').hidden=false;}
     $('reshuffle').disabled=false;makeRecommendations();renderRecommendations();filterEntries();
+    const params=new URLSearchParams(location.search);
+    if(params.get('view')==='saved') {
+      $('mode').value='saved';filterEntries();$('library').scrollIntoView();
+    }
+    const requested=entries.find(e=>e.id===params.get('card'));
+    if(requested) openEntry(requested);
   } catch { $('load-status').textContent='発想素材を読み込めませんでした。接続を確認して読み込み直せます。';$('reload').hidden=false; }
 }
 $('reshuffle').onclick=()=>{makeRecommendations();renderRecommendations();};
 for(const id of ['kind','field','mode'])$(id).onchange=filterEntries;$('search').oninput=filterEntries;$('reload').onclick=load;
+$('start-quest').onclick=()=>{
+  if(!selected)return;
+  const source={title:selected.title, detail:selected.parts.map(([heading,text])=>heading+'\n'+text).join('\n\n')};
+  try {
+    sessionStorage.setItem('creative-quest-card-draft',JSON.stringify(source));
+    location.href='./quest.html?from=shelf';
+  } catch {
+    $('quest-feedback').textContent='題材を渡せませんでした。ブラウザの保存設定を確認してください。';
+  }
+};
 $('favorite').onclick=()=>changeReaction('saved');$('less').onclick=()=>changeReaction('less');
 $('copy').onclick=async()=>{let direction='';try{direction=JSON.parse(localStorage.getItem('creative-world-direction-v1')||'{}').text||'';}catch{}
   const text=['『カイの彷徨／カイの咆哮』の創作で、次の題材を使って仮案を考えてください。','作品方針：'+direction,selected.title,...selected.parts.map(p=>p.join('\n')),'惹かれた理由：'+(reaction(selected.id).reasons||[]).join(' ／ '),'事実・作品分析・新しい仮案を区別し、既存設定との矛盾を確認してください。①評価・修正・補正 ②追加アイデア ③想定質問と返答。身近な暮らしに結びついた短い場面例を添えてください。',...selected.sources.map(s=>s.title+' '+s.url)].join('\n\n');

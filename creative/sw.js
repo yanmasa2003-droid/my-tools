@@ -1,8 +1,8 @@
-const CACHE = 'creative-tools-v8';
+const CACHE = 'creative-tools-v9';
 const CORE = [
   './workspace.css', './workspace.js',
   './studio.html', './quest.html', './map.html', './connections.html', './radar.html', './import-tree.html',
-  './shelf.html', './shelf.css?v=1', './shelf.js?v=1',
+  './shelf.html', './shelf.css?v=1', './shelf.js?v=2',
   './', './index.html', './manifest.webmanifest', './icon.svg',
   './lab.html', './lab.css', './lab.js', './lab-feed.json',
   './study.html', './study.css', './study.js', './study-data.json'
