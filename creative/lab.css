@@ -64,3 +64,5 @@ select { max-width: 100%; }
 #timeline { padding-left: 22px; }
 #timeline li { margin-bottom: 8px; }
 #setting-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+#observation { white-space: pre-line; line-height: 1.95; overflow-wrap: anywhere; }
