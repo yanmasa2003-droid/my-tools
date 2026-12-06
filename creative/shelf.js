@@ -86,9 +86,6 @@ function changeReaction(key,value) {
 function openEntry(e) {
   selected=e;
   $('quest-feedback').textContent='';
-  const mix=$('mix-card');
-  mix.hidden=!e.id.startsWith('idea:');
-  if(!mix.hidden) mix.href='./lab.html?card='+encodeURIComponent(e.id.slice(5))+'#cross';
   $('reading').hidden=false;$('reading-kind').textContent=e.kind;$('reading-title').textContent=e.title;$('reading-field').textContent=e.field;
   $('reading-body').replaceChildren(...e.parts.flatMap(([h,t])=>[el('h3',h),el('p',t)]));
   $('reading-sources').replaceChildren(el('h3','出典・関連資料'));

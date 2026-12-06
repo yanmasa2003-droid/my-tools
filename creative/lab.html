@@ -7,17 +7,17 @@
   <meta name="color-scheme" content="dark">
   <title>発想実験室 | Creative Tools</title>
   <link rel="stylesheet" href="./lab.css">
-  <script src="./lab.js?v=2" defer></script>
+  <script src="./lab.js?v=read1" defer></script>
 <link rel="stylesheet" href="./workspace.css"><script defer src="./workspace.js"></script></head>
 <body data-workspace-group="explore">
 <main>
   <header>
     <a href="./shelf.html">発想棚へ</a>
     <h1>発想実験室</h1>
-    <p>現実の仕組みを借りて、物語の一場面を変えてみる。</p>
+    <p>題材を詳しく知り、借りられる仕組みを見つける。</p>
   </header>
   <nav aria-label="実験室のページ">
-    <a href="./shelf.html">好みが育つ発想棚</a><a href="#ideas">発想カード</a><a href="#cross">掛け合わせ</a><a href="#trial">条件実験</a>
+    <a href="./shelf.html">好みが育つ発想棚</a><a href="#ideas">発想カード</a>
   </nav>
   <section id="ideas" aria-labelledby="ideas-heading">
     <div class="heading"><h2 id="ideas-heading">発想カード</h2><small id="updated" role="status"></small></div>
@@ -43,47 +43,6 @@
       </dl>
       <button id="save-card" type="button">検討メモに保存</button>
     </article>
-  </section>
-  <section id="cross" aria-labelledby="cross-heading">
-    <h2 id="cross-heading">掛け合わせ</h2><p id="cross-base" aria-live="polite"></p>
-    <p id="world-direction" class="outcome"></p>
-    <a href="./study.html#world-room">作品方針を確認・編集する</a>
-    <p>題材を選び、保存済みの設定と組み合わせて場面を考えます。ランダム選択も試せます。</p>
-    <label>作品内で試したい要素 <small>任意・端末内入力</small>
-      <input id="focus" maxlength="100" placeholder="例　主人公の初登場、巡回講義">
-    </label>
-    <div class="controls">
-      <label class="card-picker">掛け合わせる題材<select id="partner" disabled></select></label>
-      <button id="random-partner" type="button" disabled>題材をランダム選択</button>
-    </div>
-    <label>既存設定を選ぶ <small>任意</small><select id="setting">
-      <option value="">設定を使わずに試す</option>
-    </select></label>
-    <div class="controls">
-      <button id="random-setting" type="button" disabled>既存設定をランダム選択</button>
-      <button id="refresh-settings" type="button">保存済み設定を読み直す</button>
-    </div>
-    <p id="settings-status" role="status"></p>
-    <p><a href="./import-tree.html">既存メモを世界観ツリーに取り込む</a></p>
-    <details id="setting-preview" hidden><summary>選んだ設定を確認</summary><p id="setting-body"></p></details>
-    <button id="combine" type="button" disabled>選んだ内容を掛け合わせる</button>
-    <button id="random-combine" type="button" disabled>全てランダムで掛け合わせる</button>
-    <div id="combination" aria-live="polite"></div>
-    <button id="save-cross" type="button" hidden>掛け合わせを保存</button>
-    <button id="copy-scene" type="button" hidden>カイ用の相談文をコピー</button>
-  </section>
-  <section id="trial" aria-labelledby="trial-heading">
-    <h2 id="trial-heading">条件を変えて、展開を比べる</h2>
-    <p>条件を選ぶと、同じ事件で誰が動けるか、何を失うかが変わります。</p>
-    <label>実験<select id="experiment"></select></label>
-    <p id="setup"></p>
-    <div class="controls" id="parameters"></div>
-    <div id="outcome" class="outcome" aria-live="polite"></div>
-    <button id="pin" type="button">この展開を比較に固定</button>
-    <button id="save-trial" type="button">展開を保存</button>
-    <div id="comparison" class="comparison" hidden>
-      <h3>固定した展開</h3><p id="pinned"></p>
-    </div>
   </section>
   <p id="feedback" role="status"></p>
   <a href="./index.html">創作メモに戻る</a>
