@@ -2,10 +2,7 @@
 
 const $ = id => document.getElementById(id);
 const KEY = 'creative-tools-private-v2';
-const cardFields = {
-  observation: '題材', principle: '借りる仕組み', character: 'キャラ',
-  plot: 'ストーリー', world: '世界観', question: '掘り下げる問い'
-};
+const cardFields = {observation: '題材の解説', principle: '借りる仕組み'};
 
 const experiments = [
   {
@@ -296,12 +293,11 @@ $('combine').onclick = () => {
   }
   parts.push(
     '当てはめ方\n題材の因果関係を、身近な暮らし・道具・武術・仕事・制度に置き換えて試す。大きな異常を使う場合は、普段の法則との境界を一つ描く。',
-    `借りる仕組み（${first.field}）\n${first.principle}\n舞台案　${first.world}`,
-    `圧力をかける出来事（${second.field}）\n${second.plot}`,
+    `借りる仕組み（${first.field}）\n${first.principle}`,
+    `もう一つの題材（${second.field}）\n${second.observation}\n借りる仕組み　${second.principle}`,
     setting
       ? `当てはめて試す\n「${setting.title}」の人物・組織・場所のうち、誰が上の仕組みを必要としている？ もう一方の出来事で、その仕組みを守ると失うものを一つ決める。既存設定の本文と衝突する条件は、変更案として書き出す。`
       : '試し書き\n二つが同じ日に起こるとしたら、誰が舞台のルールを守り、誰が例外を求める？ 両者の最初の一言を一行ずつ書く。',
-    `掘り下げる問い\n${first.question}\n${second.question}`,
     `題材　${first.source} ${first.url}\n${second.source} ${second.url}`
   );
   combination = {

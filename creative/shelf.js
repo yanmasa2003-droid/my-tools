@@ -98,7 +98,7 @@ function openEntry(e) {
 function normalize(feed,study) {
   const sources=ids=>(ids||[]).map(id=>study.sources[id]).filter(Boolean);
   const work=id=>study.works.find(w=>w.id===id);
-  const ideas=(feed?.ideas||[]).map(i=>({id:'idea:'+i.id,title:i.title,kind:'発想カード',field:i.field,href:'./lab.html',sources:i.sources?.length?i.sources:[{title:i.source,url:i.url}],parts:[['題材の事実・読み',i.observation],['借りる仕組み',i.principle],['キャラ案',i.character],['ストーリー案',i.plot],['世界観案',i.world],...(i.timeline?.length?[['実例の歩み',i.timeline.join('\n')]]:[]),['掘り下げる問い',i.question]]}));
+  const ideas=(feed?.ideas||[]).map(i=>({id:'idea:'+i.id,title:i.title,kind:'発想カード',field:i.field,href:'./lab.html',sources:i.sources?.length?i.sources:[{title:i.source,url:i.url}],parts:[['題材の事実・読み',i.observation],['借りる仕組み',i.principle],...(i.timeline?.length?[['実例の歩み',i.timeline.join('\n')]]:[])]}));
   if(!study)return ideas;
   const works=study.works.map(w=>({id:'work:'+w.id,title:w.title,kind:'作品比較',field:w.genre||'作品分析',href:'./study.html#works-room',sources:sources(w.sources),parts:[['対象と発行部数',w.scope+'\n'+w.circulation],['暮らしと世界',w.world],['物語への入口',w.entry],['この部屋の分析',w.engine],['自作で試す',w.borrow],['問い',w.question]]}));
   const patterns=study.patterns.map(p=>({id:'pattern:'+p.id,title:p.title,kind:'共通点',field:'創作の教養・比較',href:'./study.html#works-room',sources:sources([...new Set(p.works.flatMap(id=>work(id)?.sources||[]))]),parts:[['比較した作品',p.works.map(id=>work(id)?.title||id).join(' ／ ')],['分析仮説',p.observation],['自作で確かめる',p.exercise]]}));
